@@ -1,0 +1,8 @@
+{
+  "name": "Digital Launch CRM",
+  "description": "Plateforme de Gestion de Leads",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

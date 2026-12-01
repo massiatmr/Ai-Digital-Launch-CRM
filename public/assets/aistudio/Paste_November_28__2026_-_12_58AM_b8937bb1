@@ -1,0 +1,374 @@
+Last login: Fri Nov 27 01:44:34 on ttys000
+aitamaramassi@MacBook-Pro-de-Ait ~ % cd /Users/aitamaramassi/Downloads/digital-launch-crm-28-nov-2026-00-49-24 
+aitamaramassi@MacBook-Pro-de-Ait digital-launch-crm-28-nov-2026-00-49-24 % npx supabase login
+npx supabase link --project-ref rkmpxxbtnnwsromammqx
+npx supabase functions deploy
+Need to install the following packages:
+supabase@3.4.0
+Ok to proceed? (y) y
+Hello from Supabase! Press Enter to open browser and login automatically.
+│
+◇  
+│
+Here is your login link in case browser did not open https://supabase.com/dashboard/cli/login?session_id=9c0736cc-d6ea-431c-9d34-9348e55f76d5&token_name=cli_aitamaramassi@MacBook-Pro-de-Ait.local_1795823715&public_key=0402d61ff224b7afbf019372f7fa3c8c4eeed4cd85c40a357e0012518a404e6beb95019c8e5044a09478f7c3c0607a201541b59f34cccb2fccb8609ae430cae5a4
+
+│
+◇  Enter your verification code: 
+│  81b0fae8
+Token cli_aitamaramassi@MacBook-Pro-de-Ait.local_1795823715 created successfully.
+
+You are now logged in. Happy coding!
+Target: project rkmpxxbtnnwsromammqx
+Finished supabase link.
+Target: project digital-launch-crm (rkmpxxbtnnwsromammqx) · production
+Functions to deploy:
+ • admin-manage-account
+ • ai-assistant-chat
+ • ai-bulk-import
+ • ai-lead-analysis
+ • auth-email-hook
+ • backfill-meta-audio
+ • campaigns-launch
+ • campaigns-preview-audience
+ • campaigns-process
+ • check-availability
+ • check-due-reminders
+ • check-overdue-reminders
+ • daily-report-email
+ • detect-booking-from-conversation
+ • detect-inactive-conversations
+ • duplicate-workspace
+ • edit-offer-ai
+ • execute-followup-task
+ • export-workspace
+ • facebook-auth-callback
+ • facebook-auth-init
+ • facebook-pages-manage
+ • facebook-webhook
+ • fb-check-subscription
+ • generate-followup-message
+ • generate-offer
+ • get-vapid-public-key
+ • google-auth
+ • google-calendar-callback
+ • handle-booking
+ • handle-email-suppression
+ • handle-email-unsubscribe
+ • ingest-lead
+ • landing-availability
+ • landing-book
+ • mark-conversation-read
+ • meta-ads-insights
+ • meta-capi-send
+ • meta-oauth-finalize
+ • notify-new-lead
+ • preview-template-message
+ • preview-transactional-email
+ • process-booking-reminders
+ • process-booking-wa-reminders
+ • process-email-queue
+ • process-followup-tasks
+ • qualify-conversation
+ • send-document-email
+ • send-instagram-message
+ • send-invitation
+ • send-messenger-message
+ • send-onesignal-notification
+ • send-push
+ • send-smtp-email
+ • send-test-booking-email
+ • send-transactional-email
+ • send-whatsapp-audio
+ • send-whatsapp-media
+ • send-whatsapp-message
+ • send-whatsapp-reaction
+ • suggest-replies
+ • summarize-voice
+ • sync-booking-calendar
+ • test-followup-sequence
+ • transcribe-call
+ • upload-onboarding-file
+ • validate-signature
+ • weekly-availability
+ • whatsapp-app-usage
+ • whatsapp-call-action
+ • whatsapp-call-initiate
+ • whatsapp-config-manage
+ • whatsapp-templates-manage
+ • whatsapp-webhook
+ • workspace-smtp-test
+│
+◇  Deploy 75 Functions on project digital-launch-crm 
+│  (rkmpxxbtnnwsromammqx) · production?
+│  Yes
+WARNING: Docker is not running
+Deploying Function: admin-manage-account
+Uploading asset (admin-manage-account): supabase/functions/admin-manage-account/index.ts
+Deploying Function: ai-assistant-chat
+Uploading asset (ai-assistant-chat): supabase/functions/ai-assistant-chat/index.ts
+Uploading asset (ai-assistant-chat): supabase/functions/_shared/gemini.ts
+Deploying Function: ai-bulk-import
+Uploading asset (ai-bulk-import): supabase/functions/ai-bulk-import/index.ts
+Uploading asset (ai-bulk-import): supabase/functions/_shared/gemini.ts
+Deploying Function: ai-lead-analysis
+Uploading asset (ai-lead-analysis): supabase/functions/ai-lead-analysis/index.ts
+Uploading asset (ai-lead-analysis): supabase/functions/_shared/gemini.ts
+Deploying Function: auth-email-hook
+Uploading asset (auth-email-hook): supabase/functions/auth-email-hook/deno.json
+Uploading asset (auth-email-hook): supabase/functions/auth-email-hook/index.ts
+Uploading asset (auth-email-hook): supabase/functions/_shared/email-templates/reauthentication.tsx
+Uploading asset (auth-email-hook): supabase/functions/_shared/email-templates/logo-header.tsx
+Uploading asset (auth-email-hook): supabase/functions/_shared/email-templates/email-change.tsx
+Uploading asset (auth-email-hook): supabase/functions/_shared/email-templates/recovery.tsx
+Uploading asset (auth-email-hook): supabase/functions/_shared/email-templates/magic-link.tsx
+Uploading asset (auth-email-hook): supabase/functions/_shared/email-templates/invite.tsx
+Uploading asset (auth-email-hook): supabase/functions/_shared/email-templates/signup.tsx
+Uploading asset (auth-email-hook): supabase/functions/_shared/internalAuth.ts
+Deploying Function: backfill-meta-audio
+Uploading asset (backfill-meta-audio): supabase/functions/backfill-meta-audio/index.ts
+Uploading asset (backfill-meta-audio): supabase/functions/_shared/gemini.ts
+Deploying Function: campaigns-launch
+Uploading asset (campaigns-launch): supabase/functions/campaigns-launch/index.ts
+Uploading asset (campaigns-launch): supabase/functions/_shared/whatsappPersonalization.ts
+Deploying Function: campaigns-preview-audience
+Uploading asset (campaigns-preview-audience): supabase/functions/campaigns-preview-audience/index.ts
+Deploying Function: campaigns-process
+Uploading asset (campaigns-process): supabase/functions/campaigns-process/index.ts
+Uploading asset (campaigns-process): supabase/functions/_shared/internalAuth.ts
+Deploying Function: check-availability
+Uploading asset (check-availability): supabase/functions/check-availability/index.ts
+Uploading asset (check-availability): supabase/functions/_shared/calendar/index.ts
+Uploading asset (check-availability): supabase/functions/_shared/calendar/ical.ts
+Uploading asset (check-availability): supabase/functions/_shared/calendar/types.ts
+Uploading asset (check-availability): supabase/functions/_shared/calendar/caldav.ts
+Uploading asset (check-availability): supabase/functions/_shared/calendar/microsoft.ts
+Uploading asset (check-availability): supabase/functions/_shared/calendar/google.ts
+Deploying Function: check-due-reminders
+Uploading asset (check-due-reminders): supabase/functions/check-due-reminders/index.ts
+Uploading asset (check-due-reminders): supabase/functions/_shared/internalAuth.ts
+Deploying Function: check-overdue-reminders
+Uploading asset (check-overdue-reminders): supabase/functions/check-overdue-reminders/index.ts
+Uploading asset (check-overdue-reminders): supabase/functions/_shared/internalAuth.ts
+Deploying Function: daily-report-email
+Uploading asset (daily-report-email): supabase/functions/daily-report-email/index.ts
+Uploading asset (daily-report-email): supabase/functions/_shared/dailyReport.ts
+Uploading asset (daily-report-email): supabase/functions/_shared/internalAuth.ts
+Deploying Function: detect-booking-from-conversation
+Uploading asset (detect-booking-from-conversation): supabase/functions/detect-booking-from-conversation/index.ts
+Uploading asset (detect-booking-from-conversation): supabase/functions/_shared/gemini.ts
+Uploading asset (detect-booking-from-conversation): supabase/functions/_shared/notificationPrefs.ts
+Uploading asset (detect-booking-from-conversation): supabase/functions/_shared/calendar/index.ts
+Uploading asset (detect-booking-from-conversation): supabase/functions/_shared/calendar/ical.ts
+Uploading asset (detect-booking-from-conversation): supabase/functions/_shared/calendar/types.ts
+Uploading asset (detect-booking-from-conversation): supabase/functions/_shared/calendar/caldav.ts
+Uploading asset (detect-booking-from-conversation): supabase/functions/_shared/calendar/microsoft.ts
+Uploading asset (detect-booking-from-conversation): supabase/functions/_shared/calendar/google.ts
+Uploading asset (detect-booking-from-conversation): supabase/functions/_shared/internalAuth.ts
+Deploying Function: detect-inactive-conversations
+Uploading asset (detect-inactive-conversations): supabase/functions/detect-inactive-conversations/index.ts
+Deploying Function: duplicate-workspace
+Uploading asset (duplicate-workspace): supabase/functions/duplicate-workspace/index.ts
+Deploying Function: edit-offer-ai
+Uploading asset (edit-offer-ai): supabase/functions/edit-offer-ai/index.ts
+Uploading asset (edit-offer-ai): supabase/functions/_shared/gemini.ts
+Deploying Function: execute-followup-task
+Uploading asset (execute-followup-task): supabase/functions/execute-followup-task/index.ts
+Uploading asset (execute-followup-task): supabase/functions/_shared/gemini.ts
+Uploading asset (execute-followup-task): supabase/functions/_shared/whatsappPersonalization.ts
+Uploading asset (execute-followup-task): supabase/functions/_shared/workPhoneFallback.ts
+Deploying Function: export-workspace
+Uploading asset (export-workspace): supabase/functions/export-workspace/index.ts
+Deploying Function: facebook-auth-callback
+Uploading asset (facebook-auth-callback): supabase/functions/facebook-auth-callback/index.ts
+Uploading asset (facebook-auth-callback): supabase/functions/_shared/internalAuth.ts
+Deploying Function: facebook-auth-init
+Uploading asset (facebook-auth-init): supabase/functions/facebook-auth-init/index.ts
+Deploying Function: facebook-pages-manage
+Uploading asset (facebook-pages-manage): supabase/functions/facebook-pages-manage/index.ts
+Deploying Function: facebook-webhook
+Uploading asset (facebook-webhook): supabase/functions/facebook-webhook/index.ts
+Uploading asset (facebook-webhook): supabase/functions/_shared/gemini.ts
+Deploying Function: fb-check-subscription
+Uploading asset (fb-check-subscription): supabase/functions/fb-check-subscription/index.ts
+Deploying Function: generate-followup-message
+Uploading asset (generate-followup-message): supabase/functions/generate-followup-message/index.ts
+Uploading asset (generate-followup-message): supabase/functions/_shared/gemini.ts
+Uploading asset (generate-followup-message): supabase/functions/_shared/whatsappPersonalization.ts
+Uploading asset (generate-followup-message): supabase/functions/_shared/calendar/index.ts
+Uploading asset (generate-followup-message): supabase/functions/_shared/calendar/ical.ts
+Uploading asset (generate-followup-message): supabase/functions/_shared/calendar/types.ts
+Uploading asset (generate-followup-message): supabase/functions/_shared/calendar/caldav.ts
+Uploading asset (generate-followup-message): supabase/functions/_shared/calendar/microsoft.ts
+Uploading asset (generate-followup-message): supabase/functions/_shared/calendar/google.ts
+Deploying Function: generate-offer
+Uploading asset (generate-offer): supabase/functions/generate-offer/index.ts
+Uploading asset (generate-offer): supabase/functions/_shared/gemini.ts
+Deploying Function: get-vapid-public-key
+Uploading asset (get-vapid-public-key): supabase/functions/get-vapid-public-key/index.ts
+Deploying Function: google-auth
+Uploading asset (google-auth): supabase/functions/google-auth/index.ts
+Uploading asset (google-auth): supabase/functions/_shared/internalAuth.ts
+Deploying Function: google-calendar-callback
+Uploading asset (google-calendar-callback): supabase/functions/google-calendar-callback/index.ts
+Uploading asset (google-calendar-callback): supabase/functions/_shared/internalAuth.ts
+Deploying Function: handle-booking
+Uploading asset (handle-booking): supabase/functions/handle-booking/index.ts
+Uploading asset (handle-booking): supabase/functions/_shared/notificationPrefs.ts
+Uploading asset (handle-booking): supabase/functions/_shared/calendar/index.ts
+Uploading asset (handle-booking): supabase/functions/_shared/calendar/ical.ts
+Uploading asset (handle-booking): supabase/functions/_shared/calendar/types.ts
+Uploading asset (handle-booking): supabase/functions/_shared/calendar/caldav.ts
+Uploading asset (handle-booking): supabase/functions/_shared/calendar/microsoft.ts
+Uploading asset (handle-booking): supabase/functions/_shared/calendar/google.ts
+Uploading asset (handle-booking): supabase/functions/_shared/internalAuth.ts
+Deploying Function: handle-email-suppression
+Uploading asset (handle-email-suppression): supabase/functions/handle-email-suppression/deno.json
+Uploading asset (handle-email-suppression): supabase/functions/handle-email-suppression/index.ts
+Deploying Function: handle-email-unsubscribe
+Uploading asset (handle-email-unsubscribe): supabase/functions/handle-email-unsubscribe/deno.json
+Uploading asset (handle-email-unsubscribe): supabase/functions/handle-email-unsubscribe/index.ts
+Uploading asset (handle-email-unsubscribe): supabase/functions/_shared/internalAuth.ts
+Deploying Function: ingest-lead
+Uploading asset (ingest-lead): supabase/functions/ingest-lead/index.ts
+Deploying Function: landing-availability
+Uploading asset (landing-availability): supabase/functions/landing-availability/index.ts
+Uploading asset (landing-availability): supabase/functions/_shared/calendar/index.ts
+Uploading asset (landing-availability): supabase/functions/_shared/calendar/ical.ts
+Uploading asset (landing-availability): supabase/functions/_shared/calendar/types.ts
+Uploading asset (landing-availability): supabase/functions/_shared/calendar/caldav.ts
+Uploading asset (landing-availability): supabase/functions/_shared/calendar/microsoft.ts
+Uploading asset (landing-availability): supabase/functions/_shared/calendar/google.ts
+Deploying Function: landing-book
+Uploading asset (landing-book): supabase/functions/landing-book/index.ts
+Deploying Function: mark-conversation-read
+Uploading asset (mark-conversation-read): supabase/functions/mark-conversation-read/index.ts
+Deploying Function: meta-ads-insights
+Uploading asset (meta-ads-insights): supabase/functions/meta-ads-insights/index.ts
+Deploying Function: meta-capi-send
+Uploading asset (meta-capi-send): supabase/functions/meta-capi-send/index.ts
+Deploying Function: meta-oauth-finalize
+Uploading asset (meta-oauth-finalize): supabase/functions/meta-oauth-finalize/index.ts
+Deploying Function: notify-new-lead
+Uploading asset (notify-new-lead): supabase/functions/notify-new-lead/index.ts
+Uploading asset (notify-new-lead): supabase/functions/_shared/notificationPrefs.ts
+Uploading asset (notify-new-lead): supabase/functions/_shared/internalAuth.ts
+Deploying Function: preview-template-message
+Uploading asset (preview-template-message): supabase/functions/preview-template-message/index.ts
+Uploading asset (preview-template-message): supabase/functions/_shared/gemini.ts
+Uploading asset (preview-template-message): supabase/functions/_shared/whatsappPersonalization.ts
+Deploying Function: preview-transactional-email
+Uploading asset (preview-transactional-email): supabase/functions/preview-transactional-email/deno.json
+Uploading asset (preview-transactional-email): supabase/functions/preview-transactional-email/index.ts
+Uploading asset (preview-transactional-email): supabase/functions/_shared/transactional-email-templates/registry.ts
+Uploading asset (preview-transactional-email): supabase/functions/_shared/transactional-email-templates/workspace-invitation.tsx
+Uploading asset (preview-transactional-email): supabase/functions/_shared/transactional-email-templates/logo-header.tsx
+Uploading asset (preview-transactional-email): supabase/functions/_shared/transactional-email-templates/new-lead-notification.tsx
+Uploading asset (preview-transactional-email): supabase/functions/_shared/transactional-email-templates/booking-cancelled.tsx
+Uploading asset (preview-transactional-email): supabase/functions/_shared/transactional-email-templates/booking-rescheduled.tsx
+Uploading asset (preview-transactional-email): supabase/functions/_shared/transactional-email-templates/booking-confirmation.tsx
+Deploying Function: process-booking-reminders
+Uploading asset (process-booking-reminders): supabase/functions/process-booking-reminders/index.ts
+Uploading asset (process-booking-reminders): supabase/functions/_shared/internalAuth.ts
+Deploying Function: process-booking-wa-reminders
+Uploading asset (process-booking-wa-reminders): supabase/functions/process-booking-wa-reminders/index.ts
+Uploading asset (process-booking-wa-reminders): supabase/functions/_shared/whatsappPersonalization.ts
+Uploading asset (process-booking-wa-reminders): supabase/functions/_shared/internalAuth.ts
+Deploying Function: process-email-queue
+Uploading asset (process-email-queue): supabase/functions/process-email-queue/deno.json
+Uploading asset (process-email-queue): supabase/functions/process-email-queue/index.ts
+Deploying Function: process-followup-tasks
+Uploading asset (process-followup-tasks): supabase/functions/process-followup-tasks/deno.json
+Uploading asset (process-followup-tasks): supabase/functions/process-followup-tasks/index.ts
+Uploading asset (process-followup-tasks): supabase/functions/_shared/internalAuth.ts
+Deploying Function: qualify-conversation
+Uploading asset (qualify-conversation): supabase/functions/qualify-conversation/index.ts
+Uploading asset (qualify-conversation): supabase/functions/_shared/gemini.ts
+Deploying Function: send-document-email
+Uploading asset (send-document-email): supabase/functions/send-document-email/index.ts
+Deploying Function: send-instagram-message
+Uploading asset (send-instagram-message): supabase/functions/send-instagram-message/index.ts
+Deploying Function: send-invitation
+Uploading asset (send-invitation): supabase/functions/send-invitation/index.ts
+Uploading asset (send-invitation): supabase/functions/_shared/internalAuth.ts
+Deploying Function: send-messenger-message
+Uploading asset (send-messenger-message): supabase/functions/send-messenger-message/index.ts
+Deploying Function: send-onesignal-notification
+Uploading asset (send-onesignal-notification): supabase/functions/send-onesignal-notification/index.ts
+Uploading asset (send-onesignal-notification): supabase/functions/_shared/internalAuth.ts
+Deploying Function: send-push
+Uploading asset (send-push): supabase/functions/send-push/index.ts
+Deploying Function: send-smtp-email
+Uploading asset (send-smtp-email): supabase/functions/send-smtp-email/index.ts
+Deploying Function: send-test-booking-email
+Uploading asset (send-test-booking-email): supabase/functions/send-test-booking-email/index.ts
+Deploying Function: send-transactional-email
+Uploading asset (send-transactional-email): supabase/functions/send-transactional-email/deno.json
+Uploading asset (send-transactional-email): supabase/functions/send-transactional-email/index.ts
+Uploading asset (send-transactional-email): supabase/functions/_shared/transactional-email-templates/registry.ts
+Uploading asset (send-transactional-email): supabase/functions/_shared/transactional-email-templates/workspace-invitation.tsx
+Uploading asset (send-transactional-email): supabase/functions/_shared/transactional-email-templates/logo-header.tsx
+Uploading asset (send-transactional-email): supabase/functions/_shared/transactional-email-templates/new-lead-notification.tsx
+Uploading asset (send-transactional-email): supabase/functions/_shared/transactional-email-templates/booking-cancelled.tsx
+Uploading asset (send-transactional-email): supabase/functions/_shared/transactional-email-templates/booking-rescheduled.tsx
+Uploading asset (send-transactional-email): supabase/functions/_shared/transactional-email-templates/booking-confirmation.tsx
+Uploading asset (send-transactional-email): supabase/functions/_shared/internalAuth.ts
+Deploying Function: send-whatsapp-audio
+Uploading asset (send-whatsapp-audio): supabase/functions/send-whatsapp-audio/index.ts
+Uploading asset (send-whatsapp-audio): supabase/functions/_shared/gemini.ts
+Deploying Function: send-whatsapp-media
+Uploading asset (send-whatsapp-media): supabase/functions/send-whatsapp-media/index.ts
+Deploying Function: send-whatsapp-message
+Uploading asset (send-whatsapp-message): supabase/functions/send-whatsapp-message/index.ts
+Deploying Function: send-whatsapp-reaction
+Uploading asset (send-whatsapp-reaction): supabase/functions/send-whatsapp-reaction/index.ts
+Deploying Function: suggest-replies
+Uploading asset (suggest-replies): supabase/functions/suggest-replies/index.ts
+Uploading asset (suggest-replies): supabase/functions/_shared/gemini.ts
+Deploying Function: summarize-voice
+Uploading asset (summarize-voice): supabase/functions/summarize-voice/index.ts
+Uploading asset (summarize-voice): supabase/functions/_shared/gemini.ts
+Uploading asset (summarize-voice): supabase/functions/_shared/internalAuth.ts
+Deploying Function: sync-booking-calendar
+Uploading asset (sync-booking-calendar): supabase/functions/sync-booking-calendar/index.ts
+Uploading asset (sync-booking-calendar): supabase/functions/_shared/calendar/index.ts
+Uploading asset (sync-booking-calendar): supabase/functions/_shared/calendar/ical.ts
+Uploading asset (sync-booking-calendar): supabase/functions/_shared/calendar/types.ts
+Uploading asset (sync-booking-calendar): supabase/functions/_shared/calendar/caldav.ts
+Uploading asset (sync-booking-calendar): supabase/functions/_shared/calendar/microsoft.ts
+Uploading asset (sync-booking-calendar): supabase/functions/_shared/calendar/google.ts
+Deploying Function: test-followup-sequence
+Uploading asset (test-followup-sequence): supabase/functions/test-followup-sequence/index.ts
+Deploying Function: transcribe-call
+Uploading asset (transcribe-call): supabase/functions/transcribe-call/index.ts
+Uploading asset (transcribe-call): supabase/functions/_shared/gemini.ts
+Deploying Function: upload-onboarding-file
+Uploading asset (upload-onboarding-file): supabase/functions/upload-onboarding-file/index.ts
+Deploying Function: validate-signature
+Uploading asset (validate-signature): supabase/functions/validate-signature/index.ts
+Deploying Function: weekly-availability
+Uploading asset (weekly-availability): supabase/functions/weekly-availability/index.ts
+Uploading asset (weekly-availability): supabase/functions/_shared/calendar/index.ts
+Uploading asset (weekly-availability): supabase/functions/_shared/calendar/ical.ts
+Uploading asset (weekly-availability): supabase/functions/_shared/calendar/types.ts
+Uploading asset (weekly-availability): supabase/functions/_shared/calendar/caldav.ts
+Uploading asset (weekly-availability): supabase/functions/_shared/calendar/microsoft.ts
+Uploading asset (weekly-availability): supabase/functions/_shared/calendar/google.ts
+Deploying Function: whatsapp-app-usage
+Uploading asset (whatsapp-app-usage): supabase/functions/whatsapp-app-usage/index.ts
+Deploying Function: whatsapp-call-action
+Uploading asset (whatsapp-call-action): supabase/functions/whatsapp-call-action/index.ts
+Deploying Function: whatsapp-call-initiate
+Uploading asset (whatsapp-call-initiate): supabase/functions/whatsapp-call-initiate/index.ts
+Deploying Function: whatsapp-config-manage
+Uploading asset (whatsapp-config-manage): supabase/functions/whatsapp-config-manage/index.ts
+Deploying Function: whatsapp-templates-manage
+Uploading asset (whatsapp-templates-manage): supabase/functions/whatsapp-templates-manage/index.ts
+Deploying Function: whatsapp-webhook
+Uploading asset (whatsapp-webhook): supabase/functions/whatsapp-webhook/index.ts
+Uploading asset (whatsapp-webhook): supabase/functions/_shared/gemini.ts
+Uploading asset (whatsapp-webhook): supabase/functions/_shared/notificationPrefs.ts
+Uploading asset (whatsapp-webhook): supabase/functions/_shared/workPhoneFallback.ts
+Deploying Function: workspace-smtp-test
+Uploading asset (workspace-smtp-test): supabase/functions/workspace-smtp-test/index.ts
+Deployed Functions on project rkmpxxbtnnwsromammqx: admin-manage-account, ai-assistant-chat, ai-bulk-import, ai-lead-analysis, auth-email-hook, backfill-meta-audio, campaigns-launch, campaigns-preview-audience, campaigns-process, check-availability, check-due-reminders, check-overdue-reminders, daily-report-email, detect-booking-from-conversation, detect-inactive-conversations, duplicate-workspace, edit-offer-ai, execute-followup-task, export-workspace, facebook-auth-callback, facebook-auth-init, facebook-pages-manage, facebook-webhook, fb-check-subscription, generate-followup-message, generate-offer, get-vapid-public-key, google-auth, google-calendar-callback, handle-booking, handle-email-suppression, handle-email-unsubscribe, ingest-lead, landing-availability, landing-book, mark-conversation-read, meta-ads-insights, meta-capi-send, meta-oauth-finalize, notify-new-lead, preview-template-message, preview-transactional-email, process-booking-reminders, process-booking-wa-reminders, process-email-queue, process-followup-tasks, qualify-conversation, send-document-email, send-instagram-message, send-invitation, send-messenger-message, send-onesignal-notification, send-push, send-smtp-email, send-test-booking-email, send-transactional-email, send-whatsapp-audio, send-whatsapp-media, send-whatsapp-message, send-whatsapp-reaction, suggest-replies, summarize-voice, sync-booking-calendar, test-followup-sequence, transcribe-call, upload-onboarding-file, validate-signature, weekly-availability, whatsapp-app-usage, whatsapp-call-action, whatsapp-call-initiate, whatsapp-config-manage, whatsapp-templates-manage, whatsapp-webhook, workspace-smtp-test
+You can inspect your deployment in the Dashboard: https://supabase.com/dashboard/project/rkmpxxbtnnwsromammqx/functions
